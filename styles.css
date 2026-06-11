@@ -1,0 +1,120 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+}
+html{
+    scroll-behavior: smooth;
+}
+section {
+  padding-top: 80px;
+}
+nav{  
+    background-color: #f5f5f5;  
+    border-bottom: 1px solid #cccbcb;
+    position:sticky;
+    top: 0;
+    z-index: 9999;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    padding-left: 90px;
+    padding-right: 100px;
+}
+.container a{
+    text-decoration: none;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+.logo span{
+    color: rgb(182, 48, 0);
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover{
+    color: rgb(182, 48, 0);
+}
+.headcont{
+    display: inline-block; 
+    padding-top: 80px;
+    padding-left: 200px;
+}
+.headcont h1{
+    font-size: 48px;
+    color: #333;
+}
+.btn1{
+    background-color: black;
+    height: 50px;
+    width: 150px;
+    border-radius: 25px;
+    color: white;
+    font-size: 12px;
+}
+.btn1:hover{
+    background-color: rgb(182, 48, 0);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.aboutcont{
+    display: inline-block; 
+    padding-top: 80px;
+    padding-left: 245px;
+}
+.servicescont{
+    background-color: rgb(231, 231, 231);
+    display: inline-block; 
+    padding-top: 80px;
+    padding-left: 100px;
+    width: 1251px;
+    height: 500px;
+}
+.lineup{
+    display: flex;
+    gap: 20px;
+}
+.card{
+    background-color: #f5f5f5;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    width: 300px;
+}
+.card:hover{
+    box-shadow: 0 0 15px rgb(182, 48, 0);
+    transition: box-shadow 0.3s ease;
+    translate: 5px -5px;
+    transition: translate 0.5s ease;
+}
+.contsect{
+    justify-self: center;
+}
+.formcont{
+    justify-self: center;
+}
+.formgrp{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    width: 550px;
+}
+
