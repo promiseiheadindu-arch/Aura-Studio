@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Studio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="#home" class="logo">Aura<span>.</span>Studio</a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="primary-navigation" class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="headcont">
+            <p class="eyebrow">Creative Studio - London</p>
+            <h1 class="hero-title">Bringing Ideas <span>to Life</span></h1>
+            <p class="lead">Aura Studio designs identities and digital experiences with purpose, simplicity, and elegance.</p>
+            <button class="btn1">Start a Project</button>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="aboutcont">
+            <p class="eyebrow">01 - About</p>
+            <h2 class="section-title">A studio rooted in clarity</h2>
+            <p class="lead">Aura Studio is a London-based creative agency that helps brands express their identity through modern, minimalist design. Our goal is to make every brand we touch stand out with purpose, simplicity, and elegance.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="servicescont">
+            <p class="eyebrow">02 - Services</p>
+            <h2 class="section-title">What we do</h2>
+            <div class="lineup">
+                <div class="card">
+                    <p class="card-number">01</p>
+                    <h3>Branding</h3>
+                    <p>Identity systems, logos, and visual languages that feel timeless and unmistakably yours.</p>
+                </div>
+
+                <div class="card">
+                    <p class="card-number">02</p>
+                    <h3>UI/UX Design</h3>
+                    <p>Intuitive interfaces and considered experiences that turn complexity into clarity.</p>
+                </div>
+
+                <div class="card">
+                    <p class="card-number">03</p>
+                    <h3>Web Design</h3>
+                    <p>Editorial, performant websites that translate your brand into a living digital home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contsect">
+            <p class="eyebrow">03 - Contact</p>
+            <h2 class="section-title">Let's create something.</h2>
+        </div>
+        
+        <form action="#" method="post" class="formcont">
+            <div class="formgrp">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="formgrp">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="formgrp">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn1">Send Message</button>
+        </form>
+    </section>
+
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener("click", () => {
+                const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+                menuToggle.setAttribute("aria-expanded", String(!isOpen));
+                menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+                navLinks.classList.toggle("is-open", !isOpen);
+            });
+
+            navLinks.querySelectorAll("a").forEach((link) => {
+                link.addEventListener("click", () => {
+                    menuToggle.setAttribute("aria-expanded", "false");
+                    menuToggle.setAttribute("aria-label", "Open navigation menu");
+                    navLinks.classList.remove("is-open");
+                });
+            });
+        }
+    </script>
+
+</body>
+</html>

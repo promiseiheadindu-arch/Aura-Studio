@@ -9,83 +9,107 @@
 <body>
     <nav>
         <div class="container">
-        <a href="#home"><div class="logo">Aura<span>.</span>Studio</div></a>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+            <a href="#home" class="logo">Aura<span>.</span>Studio</a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="primary-navigation" class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
-   <section id="home">
-    <div class="headcont">
-            <h4 style="color: grey; font-weight: 100;margin-top: -30px;">CREATIVE STUDIO - LONDON</h4>
-            
-            <h1 style="font-size: 90px; color: black; margin-top: -10px;">Bringing Ideas <span style="color: rgb(182, 48, 0); font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight:100">to <br>Life</h1></span>
-
-            <h4 style=" font-size: 20px; color: grey; font-weight: 100; margin-top: -10px;">Aura Studio designs identities and digital experiences with <br> purpose, simplicity, and elegance.</h4>
-
+    <section id="home">
+        <div class="headcont">
+            <p class="eyebrow">Creative Studio - London</p>
+            <h1 class="hero-title">Bringing Ideas <span>to Life</span></h1>
+            <p class="lead">Aura Studio designs identities and digital experiences with purpose, simplicity, and elegance.</p>
             <button class="btn1">Start a Project</button>
-    </div>
+        </div>
     </section>
 
     <section id="about">
-    <div class="aboutcont" id="about">
-        <h3 style="color: grey; font-weight: 100;">01 - About</h3>
-        <h1 style="font-size: 50px; font-weight: 400;">A studio rooted in clarity</h1>
-        <p style="font-size: 20px; color: #666;">Aura Studio is a London-based creative agency that helps brands <br> express their identity through modern, minimalist design. Our goal is to <br> make every brand we touch stand out with purpose, simplicity, and <br> elegance.</p>
-    </div>
+        <div class="aboutcont">
+            <p class="eyebrow">01 - About</p>
+            <h2 class="section-title">A studio rooted in clarity</h2>
+            <p class="lead">Aura Studio is a London-based creative agency that helps brands express their identity through modern, minimalist design. Our goal is to make every brand we touch stand out with purpose, simplicity, and elegance.</p>
+        </div>
     </section>
 
     <section id="services">
-    <div class="servicescont" id="services">
-        <h3 style="color: grey; font-weight: 100;">02 - Services</h3>
-        <h1 style="font-size: 50px; font-weight: 400;">What we do</h1>
-        <span class="lineup">
-            <div class="card">
-                <h4 style="color: rgb(182, 48, 0);">01</h4>
-                <h3>Branding</h3>
-                <h5 style="color: #666; font-size: 16px; font-weight: 200;">Identity systems, logos, and visual <br> languages that feel timeless and <br> unmistakably yours.</h5>
-            </div>
+        <div class="servicescont">
+            <p class="eyebrow">02 - Services</p>
+            <h2 class="section-title">What we do</h2>
+            <div class="lineup">
+                <div class="card">
+                    <p class="card-number">01</p>
+                    <h3>Branding</h3>
+                    <p>Identity systems, logos, and visual languages that feel timeless and unmistakably yours.</p>
+                </div>
 
-            <div class="card">
-                <h4 style="color: rgb(182, 48, 0);">02</h4>
-                <h3>UI/UX Design</h3>
-                <h5 style="color: #666; font-size: 16px; font-weight: 200;">Intuitive interfaces and considered <br> experiences that turn complexity into <br>clarity.</h5>
-            </div>
+                <div class="card">
+                    <p class="card-number">02</p>
+                    <h3>UI/UX Design</h3>
+                    <p>Intuitive interfaces and considered experiences that turn complexity into clarity.</p>
+                </div>
 
-            <div class="card">
-                <h4 style="color: rgb(182, 48, 0);">03</h4>
-                <h3>Web Design</h3>
-                <h5 style="color: #666; font-size: 16px; font-weight: 200;">Editorial, performant websites that <br> translate your brand into a living <br> digital home.</h5>
+                <div class="card">
+                    <p class="card-number">03</p>
+                    <h3>Web Design</h3>
+                    <p>Editorial, performant websites that translate your brand into a living digital home.</p>
+                </div>
             </div>
-        </span>
-    </div>
+        </div>
     </section>
 
     <section id="contact">
-        <div class="contsect" id="contact">
-            <h3 style="color: grey; font-weight: 100;">03 - Contact</h3>
-            <h1 style="font-size: 50px; font-weight: 400;">Let's create something.</h1>
+        <div class="contsect">
+            <p class="eyebrow">03 - Contact</p>
+            <h2 class="section-title">Let's create something.</h2>
         </div>
         
         <form action="#" method="post" class="formcont">
             <div class="formgrp">
                 <label for="name">Name</label>
-                <input type="text" id="name" name="name" required style="height: 45px; color: black;">
+                <input type="text" id="name" name="name" required>
             </div>
             <div class="formgrp">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" required style="height: 45px; color: black;">
+                <input type="email" id="email" name="email" required>
             </div>
             <div class="formgrp">
                 <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required style="height: 140px; color: black;"></textarea>
+                <textarea id="message" name="message" rows="5" required></textarea>
             </div>
             <button type="submit" class="btn1">Send Message</button>
         </form>
     </section>
+
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener("click", () => {
+                const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+                menuToggle.setAttribute("aria-expanded", String(!isOpen));
+                menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+                navLinks.classList.toggle("is-open", !isOpen);
+            });
+
+            navLinks.querySelectorAll("a").forEach((link) => {
+                link.addEventListener("click", () => {
+                    menuToggle.setAttribute("aria-expanded", "false");
+                    menuToggle.setAttribute("aria-label", "Open navigation menu");
+                    navLinks.classList.remove("is-open");
+                });
+            });
+        }
+    </script>
 
 </body>
 </html>
